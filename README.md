@@ -12,7 +12,21 @@ Full portfolio (PDF): [Graphic_Design_Portfolio.pdf](Graphic_Design_Portfolio.pd
 
 The PDF also shows the visual design of harbyezz.com, a website I built for a client. Its source is published in a separate repo.
 
-Tool: Canva.
+
+## Additional logo concepts (SVG)
+Two more concept logo sets, with the SVG source, a PNG export and a mockup image each, in the [`logos/`](logos) folder. Both are for invented brands, not client work, and were created with AI assistance as a starting sketch (not made in Canva).
+
+| Concept | Files |
+| --- | --- |
+| **Bunn El-Dar**: coffee brand, cup-in-circle mark with an Arabic wordmark | [SVG](logos/1-bunn-logo.svg), [PNG](logos/3-bunn-logo.png), [mockup](logos/5-bunn-mockup.png) |
+| **NABD IT Support**: pulse line in a rounded square, teal on navy | [SVG](logos/2-nabd-logo.svg), [PNG](logos/4-nabd-logo.png), [mockup](logos/6-nabd-mockup.png) |
+
+![Bunn El-Dar mockup](logos/5-bunn-mockup.png)
+![NABD mockup](logos/6-nabd-mockup.png)
+
+Related: [Arabic landing page concept](https://github.com/mahmoud-awad-it/bunn-landing-page-concept) and the live client site [harbyezz.com](https://harbyezz.com).
+
+Tool: Canva for the original pieces above; Figma/Illustrator-style SVG for the additional concepts.
 
 Author: Mahmoud Awad El Shahat, Cairo, Egypt.
 
