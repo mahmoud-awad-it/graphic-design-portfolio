@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="600" height="240">
+<rect width="600" height="240" fill="#0f1b2d"/>
+<g transform="translate(70,50)" fill="none" stroke="#4fd1c5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="4" y="4" width="132" height="132" rx="30" stroke="#4fd1c5"/>
+<path d="M20 72h28l14-34 24 68 14-34h20"/>
+</g>
+<text x="230" y="118" font-family="Poppins, Montserrat, Arial, sans-serif" font-weight="700" font-size="72" fill="#ffffff" letter-spacing="2">NABD</text>
+<text x="232" y="160" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#4fd1c5" letter-spacing="6">IT SUPPORT</text>
+</svg>
